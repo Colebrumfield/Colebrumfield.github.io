@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>2.4 GHz Bandpass Filter | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>2.4 GHz Bandpass Filter</h1>
+            <p>A coupled microstrip filter designed in Sonnet and tested on a vector network analyzer.</p>
+          </div>
+          <div class="cover c100">
+            <img src="images/100.png" alt="2.4 GHz Bandpass Filter design">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>My lab partner Patrick Delger and I built this filter for EE 4350 RF Systems at LSU. Our goal was to pass signals in a band centered at 2.4 GHz, attenuate signals outside that band, and compare the fabricated board with our simulation.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Design</h2>
+            <p>We designed a third-order Chebyshev filter with a target bandwidth of 10%. In Sonnet, we adjusted the length of the microstrip resonators to tune the center frequency and varied the spacing to control how strongly the resonators coupled. We then transferred the geometry to KiCad for fabrication on FR-4.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/103.png">
+              <img loading="lazy" src="images/103.png" alt="Coupled microstrip geometry">
+              <span>Coupled microstrip geometry</span>
+            </a>
+            <a href="images/104.png">
+              <img loading="lazy" src="images/104.png" alt="Simulated transmission and reflection">
+              <span>Simulated transmission and reflection</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Testing &amp; Results</h2>
+            <p>We measured the filter with a vector network analyzer. The measured response closely followed our revised Sonnet simulation, with 3.86 dB of insertion loss at 2.4285 GHz and an input reflection coefficient (S₁₁) of −14.27 dB at 2.4045 GHz.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/105.png">
+              <img loading="lazy" src="images/105.png" alt="Fabricated filter with SMA connectors">
+              <span>Fabricated filter with SMA connectors</span>
+            </a>
+            <a href="images/106.png">
+              <img loading="lazy" src="images/106.png" alt="Measured transmission on the VNA">
+              <span>Measured transmission on the VNA</span>
+            </a>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="matching-network.html">Next · Matching Network</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CryoWizard | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>CryoWizard</h1>
+            <p>A portable thermocouple data logger designed to guide users through species-specific cryopreservation protocols.</p>
+          </div>
+          <div class="cover c48">
+            <img src="images/48.png" alt="CryoWizard front">
+            <img src="images/53.png" alt="CryoWizard back">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>I’m developing CryoWizard as a student in the Electrocryobiology Lab at the Aquatic Germplasm and Genetic Resource Center (AGGRC). The goal is to guide users through a species-specific cryopreservation protocol while automatically recording temperature and elapsed time.</p>
+            <p>As the project’s sole designer, I’ve handled every step, from component selection and PCB layout to assembly, firmware development, and testing.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Design</h2>
+            <p>I designed and assembled a custom PCB around an ESP32 module. An analog-to-digital converter (ADC) reads the thermocouple signals. A color display and four buttons let users navigate the protocol, a speaker provides audible alerts, and a microSD card stores the temperature and time data.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/68.png">
+              <img loading="lazy" src="images/68.png" alt="PCB routing">
+              <span>PCB routing</span>
+            </a>
+            <a href="images/69.png">
+              <img loading="lazy" src="images/69.png" alt="CryoWizard schematic">
+              <span>CryoWizard schematic</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Firmware</h2>
+            <p>The prototype has passed all hardware checks in my demo code. The full firmware is still in development. I’m now building the step-by-step workflow for each target species’ cryopreservation protocol.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/74.png">
+              <img loading="lazy" src="images/74.png" alt="Assembled prototype running the demo firmware">
+              <span>Assembled prototype running the demo firmware</span>
+            </a>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="bandpass-filter.html">Next · 2.4 GHz Bandpass Filter</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>

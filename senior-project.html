@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>LSU Prototyping Workstation | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>LSU Prototyping Workstation</h1>
+            <p>A redesign of LSU’s all-in-one lab trainer for first- and second-year electrical engineering students.</p>
+          </div>
+          <div class="cover c205">
+            <img src="images/205.png" alt="LSU Prototyping Workstation design">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>Our senior design team is redesigning the workstation students use to build and test circuits in LSU’s introductory labs. As team lead, I coordinate assignments and plan how the modules fit together. I designed three modules for testing analog and digital circuits.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Function Generator</h2>
+            <p>Students can feed an adjustable square wave into an amplifier or another analog circuit and observe how the output changes as they vary the input frequency and amplitude. I simulated the output amplifier in LTspice and designed the module for frequencies up to 100 kHz and amplitudes up to 20 V peak-to-peak.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/209.png">
+              <img loading="lazy" src="images/209.png" alt="Waveform generation and amplifier schematic">
+              <span>Waveform generation and amplifier schematic</span>
+            </a>
+            <a href="images/210.png">
+              <img loading="lazy" src="images/210.png" alt="Function generator routing">
+              <span>Function generator routing</span>
+            </a>
+            <a href="images/215.png">
+              <img loading="lazy" src="images/215.png" alt="Frequency and amplitude controls">
+              <span>Frequency and amplitude controls</span>
+            </a>
+            <a href="images/216.png">
+              <img loading="lazy" src="images/216.png" alt="Function generator underside">
+              <span>Function generator underside</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Clock Generator</h2>
+            <p>The clock generator supplies the timing signal for digital logic circuits such as counters and shift registers. I paired a 50 MHz oscillator with binary frequency dividers so students can run a circuit at high speed or slow it down enough to follow each state change by eye.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/211.png">
+              <img loading="lazy" src="images/211.png" alt="Oscillator and divider schematic">
+              <span>Oscillator and divider schematic</span>
+            </a>
+            <a href="images/212.png">
+              <img loading="lazy" src="images/212.png" alt="Clock generator routing">
+              <span>Clock generator routing</span>
+            </a>
+            <a href="images/217.png">
+              <img loading="lazy" src="images/217.png" alt="Clock selector and output">
+              <span>Clock selector and output</span>
+            </a>
+            <a href="images/218.png">
+              <img loading="lazy" src="images/218.png" alt="Clock generator underside">
+              <span>Clock generator underside</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Debounced Pushbuttons</h2>
+            <p>The pushbuttons give students manual inputs for digital logic circuits. A mechanical switch can bounce several times during a single press. I paired an RC network with a Schmitt trigger so the circuit registers one clean transition when a student presses a button.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/213.png">
+              <img loading="lazy" src="images/213.png" alt="Debounce circuit schematic">
+              <span>Debounce circuit schematic</span>
+            </a>
+            <a href="images/214.png">
+              <img loading="lazy" src="images/214.png" alt="Pushbutton routing">
+              <span>Pushbutton routing</span>
+            </a>
+            <a href="images/219.png">
+              <img loading="lazy" src="images/219.png" alt="Pushbutton controls">
+              <span>Pushbutton controls</span>
+            </a>
+            <a href="images/220.png">
+              <img loading="lazy" src="images/220.png" alt="Pushbutton board underside">
+              <span>Pushbutton board underside</span>
+            </a>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="coral-lighting.html">Next · Coral Lighting System</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Compact Stack | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>Compact Stack</h1>
+            <p>My first PCB design, a compact guitar amplifier with built-in power for four effects pedals.</p>
+          </div>
+          <div class="cover c183">
+            <img src="images/183.png" alt="Compact Stack front">
+            <img src="images/184.png" alt="Compact Stack back">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>I wanted a small guitar amplifier that could drive a speaker cabinet and power my effects pedals. Compact Stack was my first attempt at fitting the full audio path and pedal power supply into one enclosure.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Design</h2>
+            <p>I paired a Fender Bassman–inspired preamp with a tube amplifier simulation circuit from the Baja Reactor. A 10 W Class-D power amplifier drives the speaker, and four 9 V outputs supply power to external pedals.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/188.png">
+              <img loading="lazy" src="images/188.png" alt="Preamp, effects loop, power amplifier, and supply schematic">
+              <span>Preamp, effects loop, power amplifier, and supply schematic</span>
+            </a>
+            <a href="images/187.png">
+              <img loading="lazy" src="images/187.png" alt="Compact Stack PCB layout">
+              <span>Compact Stack PCB layout</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Testing &amp; Results</h2>
+            <p>The crowded PCB layout made assembly difficult, and I heard substantial noise at the speaker output during testing. Those problems shaped my next design, <a href="power-pal.html">Power Pal</a>. I simplified the signal path and gave the power supply filtering and PCB layout more attention.</p>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="senior-project.html">Next · LSU Prototyping Workstation</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>

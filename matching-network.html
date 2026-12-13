@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Matching Network | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>Matching Network</h1>
+            <p>A microstrip matching network designed to match an unknown load to 50 Ω at 2.4 GHz.</p>
+          </div>
+          <div class="cover c118">
+            <img src="images/118.png" alt="Matching Network design">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>For EE 4350 RF Systems at LSU, my lab partner Patrick Delger and I started with an unknown load. Our goal was to measure its impedance and design a network that would minimize reflections when we connected it to a 50 Ω system.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Design</h2>
+            <p>We used a vector network analyzer (VNA) to measure the load impedance at 2.4 GHz. We plotted the measured value of 32.835 − j40.460 Ω on a Smith chart and used the chart to find the length of 50 Ω line that would transform the load to a purely resistive 17.72 Ω.</p>
+            <p>We then designed a 29.76 Ω quarter-wave transformer to match that resistance to 50 Ω. After fabricating the board, we connected the original load and used the VNA to measure the network’s input reflection across frequency.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/122.png">
+              <img loading="lazy" src="images/122.png" alt="Impedance transformation on the Smith chart">
+              <span>Impedance transformation on the Smith chart</span>
+            </a>
+            <a href="images/120.png">
+              <img loading="lazy" src="images/120.png" alt="Microstrip layout in KiCad">
+              <span>Microstrip layout in KiCad</span>
+            </a>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="power-pal.html">Next · Power Pal</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Power Pal | Cole Brumfield</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="brand">Project Portfolio</a>
+      <nav>
+        <a href="https://www.linkedin.com/in/colebbrumfield/">LinkedIn</a>
+        <a class="contact" href="mailto:colebbrumfield@gmail.com">
+          <svg width="17" height="16" viewBox="0 0 20 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="1" width="18" height="14" rx="3"></rect><path d="M2 3l8 6 8-6"></path></svg>Contact
+        </a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <section class="intro">
+          <div>
+            <h1>Power Pal</h1>
+            <p>A Class-D guitar amplifier and isolated 9 V pedal supply on one compact PCB.</p>
+          </div>
+          <div class="cover c147">
+            <img src="images/147.png" alt="Power Pal front">
+            <img src="images/150.png" alt="Power Pal back">
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Project Overview</h2>
+            <p>I wanted to power my entire electric guitar setup with one power cable and plug my pedalboard directly into a speaker cabinet. I simplified my earlier <a href="compact-stack.html">Compact Stack</a> design by letting my pedals shape the tone and focusing the new board on amplification and power delivery.</p>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Design</h2>
+            <p>Power Pal combines a Class-D amplifier that drives the speaker cabinet with isolated 9 V outputs that power the effects pedals. The signal from the last pedal feeds the amplifier, so the board doesn’t need a separate preamp.</p>
+            <p>To reduce noise at the speaker output, I improved the filtering on the power rails and revised the PCB layout. I also reworked the circuit to reduce audible transients when switching the amplifier on and off.</p>
+          </div>
+          <div class="gallery">
+            <a href="images/164.png">
+              <img loading="lazy" src="images/164.png" alt="Power Pal PCB layout">
+              <span>Power Pal PCB layout</span>
+            </a>
+            <a href="images/165.png">
+              <img loading="lazy" src="images/165.png" alt="Amplifier and power supply schematic">
+              <span>Amplifier and power supply schematic</span>
+            </a>
+          </div>
+        </section>
+        <section class="block">
+          <div>
+            <h2>Future Work</h2>
+            <p>I’m considering two options for the next revision. One would let me power the pedalboard through USB-C Power Delivery. The other would put the amplifier inside the speaker cabinet.</p>
+          </div>
+        </section>
+        <!-- ADD SECTIONS HERE -->
+        <div class="other">
+          <a href="index.html#projects">All projects</a>
+          <a href="compact-stack.html">Next · Compact Stack</a>
+        </div>
+      </article>
+      <dialog aria-label="Image viewer">
+        <div class="bar">
+          <button id="prev">Previous</button>
+          <span></span>
+          <button id="next">Next</button>
+          <button id="close">Close</button>
+        </div>
+        <div class="viewer">
+          <img alt="">
+        </div>
+        <p></p>
+      </dialog>
+      <script src="gallery.js"></script>
+    </main>
+    <footer>
+      <span>© 2026 Cole Brumfield</span>
+      <a href="mailto:colebbrumfield@gmail.com">colebbrumfield@gmail.com</a>
+    </footer>
+  </body>
+</html>
