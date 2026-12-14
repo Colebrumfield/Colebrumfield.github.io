@@ -4,7 +4,36 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Coral Lighting System | Cole Brumfield</title>
-    <link rel="stylesheet" href="style.css">
+    <style>*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;font:16px Arial,Helvetica,sans-serif;color:#142620;background:#fbfcf9;--green:#007653}header,main,footer{width:min(1160px,89%);margin:auto}header,nav,.brand,footer,.contact{display:flex;align-items:center}header,footer,.section{justify-content:space-between}header{height:85px;border-bottom:1px solid #dae3de}a{color:inherit;text-decoration:none}a:hover{color:var(--green)}.brand{font-size:20px;font-weight:700;letter-spacing:-.85px;gap:12px}nav{gap:31px;font-weight:500;font-size:15px}.contact{background:#103e31;color:white;padding:12px 18px;border-radius:9px;gap:9px}.contact:hover{background:#007653;color:white}h1,h2,h3,p{margin:0}h1{font-size:clamp(42px,5.4vw,74px);letter-spacing:-.065em;line-height:1.06;margin:15px 0 18px}h1 span{color:#009a69}h2{font-size:33px;letter-spacing:-1.5px}h3{font-size:clamp(22px,1.8vw,26px);letter-spacing:-.9px;margin:18px 0 7px}p{color:#485b53;line-height:1.57}.hero{padding:61px 0 55px;margin-bottom:36px;border-bottom:1px solid #dae3de}.label{color:var(--green);font:600 13px monospace;letter-spacing:1.55px;text-transform:uppercase}.hero p,.intro p{font-size:clamp(18px,1.55vw,21px);max-width:810px;letter-spacing:-.25px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px;margin:25px 0 72px}.cover{display:flex;justify-content:center;align-items:center;aspect-ratio:1.6;border-radius:14px;overflow:hidden;background:white;box-shadow:0 0 0 1px #14262012;gap:3%;position:relative}.cover img,.cover a{display:block;object-fit:contain;width:94%;max-height:90%;min-width:0}.cover a{height:90%}.cover a img{width:100%;height:100%;max-height:100%}.c48>* ,.c147>*{max-width:36%}.c183>*{max-width:45%}.c48,.c147{background:linear-gradient(#cacAE4,#6e6e88)}.c183{background:linear-gradient(#c7c7e1,#70708a)}.c100,.c118{background:linear-gradient(#bfbfd9,#75758f)}.c205 img{width:100%}.progress{background:#e2f0e9;color:#175b46;font-weight:bold;font-size:19px}.card:hover .cover{box-shadow:0 0 0 2px var(--green)}.intro,.block{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:6%;padding:46px 0;border-bottom:1px solid #dae3de}.intro{align-items:center}.intro h1{font-size:clamp(38px,4.4vw,64px)}.block h2{font-size:28px;letter-spacing:-1px;margin-bottom:13px}.block p{font-size:18px}.block p a,.other a{color:var(--green);text-decoration:underline;text-underline-offset:4px}.block>div:only-child{grid-column:1/-1;max-width:830px}.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.gallery img{width:100%;height:200px;object-fit:contain;border-radius:9px;border:1px solid #dbe2df;background:white;padding:6px}.gallery a:only-child{grid-column:1/-1}.gallery a:only-child img{height:325px}.gallery span{font-size:14px;display:block;margin-top:6px}.gallery a,.intro a{cursor:zoom-in}.gallery a:hover img{border-color:var(--green)}.other,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px}.other{padding:40px 0 60px;font-weight:600}.other a:last-child{text-align:right}footer{border-top:1px solid #dae3de;padding:28px 0 38px;font-size:14px;color:#426054;flex-wrap:wrap;gap:13px}
+dialog{border:0;border-radius:14px;padding:15px;width:min(95vw,1200px);max-height:95dvh}dialog::backdrop{background:#081e19dc}body:has(dialog[open]){overflow:hidden}.viewer{overflow:auto;height:68dvh;margin:12px 0}.viewer img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}.viewer img.zoom{width:max(150%,1000px);height:auto;cursor:zoom-out}button{background:#103e31;color:white;cursor:pointer;border:none;padding:10px 16px;font:inherit;border-radius:7px}button:hover{background:var(--green)}.bar span{margin-right:auto}dialog p{text-align:center}
+@media(max-width:950px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.block{grid-template-columns:1fr;gap:24px;padding:30px 0}.intro .cover{width:min(100%,590px)}}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:32px}.hero{padding:36px 0;margin-bottom:25px}nav{gap:14px;font-size:14px}.brand{font-size:17px}.contact{padding:10px}.contact svg{display:none}header{height:69px}.gallery img{height:150px}.bar{gap:6px;font-size:14px}button{padding:9px}.other{font-size:14px}.intro h1{margin-top:4px}.hero h1{font-size:52px}.block p{font-size:17px}.block h2{font-size:25px}.other a:first-child{flex-shrink:0}}
+.block p+p{margin-top:16px}.hero h1{margin-top:0;text-wrap:balance}.hero p{max-width:830px}.block h2{line-height:1.2}.block p strong{color:#142620}
+@media(max-width:650px){.hero h1{font-size:clamp(36px,10vw,50px)}.hero p{font-size:17px}}
+
+.cover img{height:90%}.cover a img{height:100%}
+.gallery a,.block>div,.intro>div,.other a{min-width:0}
+.gallery img{display:block}
+.gallery span,.other a,h1,h2,footer,article p{overflow-wrap:anywhere}
+dialog{max-height:95vh;max-height:95dvh}
+.viewer{height:65vh;height:65dvh;overscroll-behavior:contain}
+dialog[open]{display:flex;flex-direction:column}
+.bar,dialog p{flex:none}
+.viewer{min-height:0}
+.bar button{min-height:44px}
+@media(max-width:420px){
+ header,main,footer{width:92%}
+ nav{gap:10px;font-size:13px}
+ .brand{font-size:16px}
+ .contact{padding:10px 8px}
+ .bar{font-size:13px;gap:4px}
+ .bar button{padding:7px}
+ dialog{padding:9px;max-width:96vw}
+ .gallery a:only-child img{height:240px}
+ .intro h1{font-size:clamp(30px,9vw,38px)}
+}
+@media(max-width:350px){header{flex-wrap:wrap;gap:4px}.brand{font-size:15px}nav{gap:7px}}
+</style>
   </head>
   <body>
     <header>
@@ -55,7 +84,58 @@
         </div>
         <p></p>
       </dialog>
-      <script src="gallery.js"></script>
+      <script>(() => {
+ const dialog = document.querySelector('dialog')
+ const photos = [...document.querySelectorAll('article img')]
+ if (!photos.length || !dialog || !dialog.showModal) return
+ const viewer = dialog.querySelector('.viewer'), image = viewer.querySelector('img')
+ const counter = dialog.querySelector('.bar span'), caption = dialog.querySelector('p')
+ let pos = 0, version = 0
+ function show(i) {
+   const token = ++version
+   pos = (i + photos.length) % photos.length
+   const pic = photos[pos]
+   image.classList.remove('zoom')
+   image.src = pic.src
+   image.alt = caption.textContent = pic.alt
+   counter.textContent = (pos + 1) + ' / ' + photos.length
+   if (!dialog.open) dialog.showModal()
+   viewer.scrollTop = viewer.scrollLeft = 0
+   function upgrade(retry) {
+     if (version !== token || !dialog.open) return
+     const full = new Image()
+     full.onload = () => {
+       if (version === token && dialog.open && full.naturalWidth) image.src = full.src
+     }
+     full.onerror = () => {
+       if (!retry && version === token) setTimeout(() => upgrade(true), 500)
+     }
+     full.src = pic.closest('a').href + (retry ? '?retry=1' : '')
+   }
+   upgrade(false)
+ }
+ photos.forEach((pic,i) => {
+   pic.closest('a').onclick = e => {
+     if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return
+     e.preventDefault()
+     show(i)
+   }
+ })
+ dialog.querySelector('#prev').onclick = () => show(pos-1)
+ dialog.querySelector('#next').onclick = () => show(pos+1)
+ dialog.querySelector('#close').onclick = () => dialog.close()
+ dialog.onkeydown = e => {
+   if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+     e.preventDefault()
+     show(pos + (e.key === 'ArrowRight' ? 1 : -1))
+   }
+ }
+ dialog.onclick = e => { if (e.target === dialog) dialog.close() }
+ image.onclick = () => {
+   if (!image.classList.toggle('zoom')) viewer.scrollTop = viewer.scrollLeft = 0
+ }
+})()
+</script>
     </main>
     <footer>
       <span>© 2026 Cole Brumfield</span>
